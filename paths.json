@@ -1,22 +1,22 @@
 {
   "mappings": [
-    "/content/wknd-universal/language-masters/en:/",
-    "/content/wknd-universal/language-masters/en/:/en/",
-    "/content/wknd-universal/language-masters/fr/:/fr/",
-    "/content/wknd-universal/language-masters/fr:/fr",
-    "/content/wknd-universal/language-masters/es/:/es/",
-    "/content/wknd-universal/language-masters/es:/es",
-    "/content/wknd-universal/language-masters/ja/:/ja/",
-    "/content/wknd-universal/language-masters/ja:/ja",
-    "/content/wknd-universal/language-masters/de/:/de/",
-    "/content/wknd-universal/language-masters/de:/de",
-    "/content/wknd-universal/configuration:/.helix/config.json",
-    "/content/wknd-universal/metadata:/metadata.json",
-    "/content/wknd-universal/redirects:/redirects.json",
-    "/content/wknd-universal/placeholders:/placeholders.json"
+    "/content/691db7ea40ec9088b12a19e4/language-masters/en:/",
+    "/content/691db7ea40ec9088b12a19e4/language-masters/en/:/en/",
+    "/content/691db7ea40ec9088b12a19e4/language-masters/fr/:/fr/",
+    "/content/691db7ea40ec9088b12a19e4/language-masters/fr:/fr",
+    "/content/691db7ea40ec9088b12a19e4/language-masters/es/:/es/",
+    "/content/691db7ea40ec9088b12a19e4/language-masters/es:/es",
+    "/content/691db7ea40ec9088b12a19e4/language-masters/ja/:/ja/",
+    "/content/691db7ea40ec9088b12a19e4/language-masters/ja:/ja",
+    "/content/691db7ea40ec9088b12a19e4/language-masters/de/:/de/",
+    "/content/691db7ea40ec9088b12a19e4/language-masters/de:/de",
+    "/content/691db7ea40ec9088b12a19e4/configuration:/.helix/config.json",
+    "/content/691db7ea40ec9088b12a19e4/metadata:/metadata.json",
+    "/content/691db7ea40ec9088b12a19e4/redirects:/redirects.json",
+    "/content/691db7ea40ec9088b12a19e4/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/wknd-universal/",
-    "/content/dam/wknd-universal/"
+    "/content/691db7ea40ec9088b12a19e4/",
+    "/content/dam/691db7ea40ec9088b12a19e4/"
   ]
 }
